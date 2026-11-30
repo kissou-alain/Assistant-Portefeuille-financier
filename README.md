@@ -35,7 +35,7 @@ Prix   ──► Agent Risque ───────┤  covariance de Ledoit-Wol
 - **Régime et Alerte** : les régimes repèrent le risque à venir (volatilité future plus forte en Stress) ; toutes les crises connues sont détectées.
 - **Allocation** : le risque de chaque profil est respecté ; pas de surperformance établie face à des règles simples de même risque (moins bien pour le profil Prudent). L'agent PPO ne se généralise pas au test.
 
-**Rapport complet** : [`reports/Rapport_Projet_MultiAgent_Portefeuille_v4.pdf`](reports/Rapport_Projet_MultiAgent_Portefeuille_v4.pdf).
+**Rapport complet** : [`reports/Rapport_Projet_MultiAgent_Portefeuille.pdf`](reports/Rapport_Projet_MultiAgent_Portefeuille.pdf).
 
 **Livrables finaux** : le rapport ci-dessus, la présentation [`reports/Presentation_Projet_MultiAgent_Portefeuille.pptx`](reports/Presentation_Projet_MultiAgent_Portefeuille.pptx) (21 diapositives), la vidéo de présentation (transmise séparément : son poids dépasse la limite de GitHub), le code source de ce dépôt et le notebook `notebooks/Projet_MultiAgent_Portefeuille_v4.ipynb`.
 
