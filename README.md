@@ -35,9 +35,9 @@ Prix   ──► Agent Risque ───────┤  covariance de Ledoit-Wol
 - **Régime et Alerte** : les régimes repèrent le risque à venir (volatilité future plus forte en Stress) ; toutes les crises connues sont détectées.
 - **Allocation** : le risque de chaque profil est respecté ; pas de surperformance établie face à des règles simples de même risque (moins bien pour le profil Prudent). L'agent PPO ne se généralise pas au test.
 
-**Rapport complet** : [`reports/Rapport_Projet_MultiAgent_Portefeuille_v4.pdf`](reports/Rapport_Projet_MultiAgent_Portefeuille_v4.pdf). Ses sources LaTeX sont dans `reports/rapport/` (compilation : `tectonic main.tex`, ou Overleaf avec XeLaTeX).
+**Rapport complet** : [`reports/Rapport_Projet_MultiAgent_Portefeuille_v4.pdf`](reports/Rapport_Projet_MultiAgent_Portefeuille_v4.pdf).
 
-**Livrables finaux (version 4)** : le rapport ci-dessus, la présentation [`reports/Presentation_Projet_MultiAgent_Portefeuille_v4.pptx`](reports/Presentation_Projet_MultiAgent_Portefeuille_v4.pptx) le script de la vidéo [`reports/Script_Video_v4.md`](reports/Script_Video_v4.md) (également placé dans les notes de l'orateur de [`reports/Presentation_Projet_MultiAgent_Portefeuille_v4_script_video.pptx`](reports/Presentation_Projet_MultiAgent_Portefeuille_v4_script_video.pptx), pour l'enregistrement avec Caméo) et le notebook `notebooks/Projet_MultiAgent_Portefeuille_v4.ipynb`. Les versions antérieures (rapport Word, première présentation et premier script vidéo, anciens notebooks, application Streamlit) sont rangées dans [`archives/`](archives/README.md), pour l'historique uniquement.
+**Livrables finaux** : le rapport ci-dessus, la présentation [`reports/Presentation_Projet_MultiAgent_Portefeuille.pptx`](reports/Presentation_Projet_MultiAgent_Portefeuille.pptx) (21 diapositives), la vidéo de présentation (transmise séparément : son poids dépasse la limite de GitHub), le code source de ce dépôt et le notebook `notebooks/Projet_MultiAgent_Portefeuille_v4.ipynb`.
 
 Tous les tableaux : [`results/resultats_synthese.md`](results/resultats_synthese.md). Explication de chaque modèle : [`docs/fiches_modeles.md`](docs/fiches_modeles.md).
 
@@ -84,7 +84,6 @@ powershell -ExecutionPolicy Bypass -File .\start.ps1
 - **Mode rapide** : mettre `QUICK_RUN = True` dans la section 0 (`tools/sections/s00_introduction.py`) pour une exécution de test en environ 6 minutes (grilles réduites ; résultats non représentatifs).
 - **Lancement manuel de l'application**, dans deux terminaux :
   `.venv\Scripts\python.exe -m uvicorn api.main:app --port 8000` puis `cd web ; npm run dev`. Documentation de l'API : http://localhost:8000/docs
-- **Application de repli** (Streamlit, version 1) : `.venv\Scripts\streamlit.exe run archives/application_streamlit_v1/streamlit_app.py`
 - **Mise à jour des données** depuis l'application (page Données) : téléchargement incrémental limité à 30 s, contrôles avant écriture, sauvegarde et restauration ; les modèles ne sont pas ré-entraînés.
 
 ## Reproduction des résultats
@@ -132,9 +131,8 @@ powershell -ExecutionPolicy Bypass -File .\start.ps1
 │                         backtest, laboratoire, agents, données)
 ├── models/               modèles entraînés (générés par le notebook)
 ├── results/              tableaux de résultats
-├── reports/              rapport final (PDF) et ses sources LaTeX (rapport/), présentation PowerPoint, figures
-├── docs/                 fiches explicatives des modèles
-└── archives/             versions antérieures (rapport Word, anciens notebooks, application Streamlit…)
+├── reports/              rapport final (PDF), présentation PowerPoint, figures
+└── docs/                 fiches explicatives des modèles
 ```
 
 ## Version en ligne

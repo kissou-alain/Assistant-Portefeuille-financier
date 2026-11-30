@@ -16,6 +16,9 @@ notebooks/_test_*.ipynb
 # Seule la sauvegarde locale créée par la mise à jour des données est exclue (doublon).
 data/backup/
 
+# Vidéos (trop lourdes pour GitHub, transmises séparément)
+*.mp4
+
 # Application web (Next.js)
 web/node_modules/
 web/.next/
